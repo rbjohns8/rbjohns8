@@ -3,8 +3,8 @@
 *University of North Carolina at Greensboro*
 
 * 🏛️ **Visiting Assistant Professor** | [Department of Computer Science, UNCG](https://compsci.uncg.edu/)
-* 🎓 **Faculty Advisor** | UNCG ACM Student Chapter | 2025 - Present
-* 🎓 **Faculty Advisor** | LeetClub | 2026 - Present
+* 🎓 **Faculty Advisor** | UNCG ACM Student Chapter | 2025 – Present
+* 🎓 **Faculty Advisor** | LeetClub | 2026 – Present
 * 🎮 **Technical Director** | UNCG Game Development Club (Long-Term Project)
 * 📄 **[Academic Curriculum Vitae](https://drive.google.com/file/d/1Y7E1CEW0meI7640NNvEwhKDTfLixRo8t/view?usp=drive_link)**
 
@@ -27,7 +27,7 @@ Systems researcher specializing in High-Performance Computing (HPC), Compiler En
 ### 🎮 Game Development & Leadership
 * **Technical Director, UNCG Game Development Club:** Mentoring the next generation of developers and overseeing long-term collaborative projects.
 * **Lead Architect, Codename: 'Seraph's Despair':** Overseeing a multi-year volunteer-driven simulation project focused on systemic complexity and performance.
-* **Legacy Archive:** Managing a 25-year private codebase of projects, scratch-built engines and systems (1999 – 2026) (offline).
+* **Legacy Archive:** Managing a 25-year private codebase of projects, scratch-built engines and systems (1999 – 2026, offline).
 
 ### 🛠️ Technical Stack
 * **Languages:** Chapel, C/C++, C#, GDScript, Python | Full technical history available in [CV](https://drive.google.com/file/d/1Y7E1CEW0meI7640NNvEwhKDTfLixRo8t/view?usp=drive_link)
@@ -41,7 +41,7 @@ Systems researcher specializing in High-Performance Computing (HPC), Compiler En
 ### 🔒 Note on Repository Privacy
 To protect intellectual property and the integrity of long-term collaborative projects, my primary codebases are maintained in **private repositories**. Professional inquiries regarding specific implementations or academic collaborations are welcome.
 
-**Copyright © 2025 - 2026 Richard B. Johnson. All rights reserved.**
+**Copyright © 2025 – 2026 Richard B. Johnson. All rights reserved.**
 
 <!--
 **rbjohns8/rbjohns8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
