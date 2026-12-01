@@ -7,7 +7,7 @@
 * 🎓 **Faculty Advisor** | LeetClub | 2026 – Present
 * 🎮 **Technical Director** | UNCG Game Development Club (Long-Term Project)
 * 📄 **[Academic Curriculum Vitae](https://drive.google.com/file/d/1Y7E1CEW0meI7640NNvEwhKDTfLixRo8t/view?usp=drive_link)**
-* 📚 **[Google Scholar](https://scholar.google.com/citations?user=jFBfXY4AAAAJ)**
+* 📚 **[Google Scholar](https://scholar.google.com/citations?user=jEBfXY4AAAAJ)**
 
 ---
 ### 🎓 Academic Background
