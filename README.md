@@ -25,7 +25,7 @@ Systems researcher specializing in High-Performance Computing (HPC), Compiler En
 
 * **Systems Programming:** Scalable parallel and distributed systems, low-level memory management, and high-performance runtime optimization.
 * **Compiler Engineering:** Inter-node optimizations, custom distributed profilers, and the design of novel language features and compiler passes to bridge emerging technologies with highly-optimized, massively parallel next-gen architectures.
-* **Game Architecture:** Real-time simulation loops, parallel task execution, data-oriented engine design, spatial grid updates, programmable graphics pipelines (GLSL/GDShader), physics and AI systems, and decision-making models (FSM, behavior trees, pathfinding).
+* **Game Architecture:** Real-time simulation loops, parallel task execution, data-oriented engine design, spatial grid updates, programmable graphics pipelines (GLSL/GDShader), physics, and decision-making models (FSM, behavior trees, pathfinding).
 
 ### 🎮 Game Development & Leadership
 * **Technical Director, UNCG Game Development Club:** Mentoring the next generation of developers and overseeing long-term collaborative projects.
@@ -37,7 +37,7 @@ Systems researcher specializing in High-Performance Computing (HPC), Compiler En
 * **Engines:** Godot Engine, Unity, Unreal Engine, Custom Engine Development
 * **Graphics & Media APIs:** DirectX, Direct3D, OpenGL/GLSL, Godot shaders
 * **Parallel & Distributed Frameworks:** MPI, Pthreads, OpenMP, CUDA, GASNet, RMA / RDMA, PMDK
-* **Specialties:** High-performance systems, compiler engineering, custom profiling frameworks, graphics & shader programming, and simulation AI.
+* **Specialties:** High-performance computing systems, parallel systems, compiler engineering, custom profiling frameworks, graphics & shader programming, and simulation AI.
 
 ---
 
