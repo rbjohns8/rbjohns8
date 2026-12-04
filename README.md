@@ -37,7 +37,7 @@ Systems researcher specializing in High-Performance Computing (HPC), Compiler En
 * **Engines:** Godot Engine, Unity, Unreal Engine, Custom Engine Development
 * **Graphics & Media APIs:** DirectX, Direct3D, OpenGL/GLSL, Godot shaders
 * **Parallel & Distributed Frameworks:** MPI, Pthreads, OpenMP, CUDA, GASNet, RMA / RDMA, PMDK
-* **Specialties:** High-performance systems, compiler engineering, graphics & shader programming, and game AI systems.
+* **Specialties:** High-performance systems, compiler engineering, custom profiling frameworks, graphics & shader programming, and simulation AI.
 
 ---
 
