@@ -1,5 +1,5 @@
 # Dr. Richard B. Johnson
-### **Visiting Assistant Professor of Computer Science | Game Engine Architect**
+### **Visiting Assistant Professor of Computer Science**
 *University of North Carolina at Greensboro*
 
 * 🏛️ **Visiting Assistant Professor** | [Department of Computer Science, UNCG](https://compsci.uncg.edu/)
